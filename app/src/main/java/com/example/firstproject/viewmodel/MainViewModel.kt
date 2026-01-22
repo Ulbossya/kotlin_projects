@@ -10,7 +10,6 @@ class MainViewModel : ViewModel() {
 
     private val repository = MessageRepository()
 
-    // Compose UI бақылайтын state
     var message by mutableStateOf("Жүктелуде...")
         private set
 

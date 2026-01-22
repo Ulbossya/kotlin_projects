@@ -20,7 +20,7 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
-        viewModel.loadMessage() // деректі жүктеу
+        viewModel.loadMessage()
 
         setContent {
             Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
